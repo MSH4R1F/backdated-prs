@@ -141,18 +141,6 @@ PR-001/
 message: "test: add tests for new feature"
 ```
 
-**F2P Test Pattern** - Use dynamic imports so tests fail gracefully before the feature exists:
-
-```typescript
-describe('NewFeature', () => {
-  it('should have NewFeature exported', () => {
-    // Dynamic require - fails before PR, passes after
-    const { NewFeature } = require('./new-feature');
-    expect(NewFeature).toBeDefined();
-  });
-});
-```
-
 ---
 
 ## Step 7: Add Base Tests (Required for P2P)

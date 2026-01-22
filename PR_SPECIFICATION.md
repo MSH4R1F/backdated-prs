@@ -200,7 +200,7 @@ it('should have findAll method', () => {
 **Why this is bad:**
 - Doesn't validate actual functionality
 - Doesn't test the behavior described in the issue
-- Gets low "test to issue alignment" scores
+- low "test to issue alignment"
 - Provides no confidence the feature actually works
 
 ### Write Tests That Validate Core Functionality
