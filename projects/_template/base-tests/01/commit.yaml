@@ -1,0 +1,15 @@
+# Base Test Commit Definition
+# These are P2P tests inserted before any PRs
+
+# Required: Commit message
+message: "test: add base test suite"
+
+# Required: Commit SHA to insert after
+# Find with: git log --oneline
+insert_after_sha: "abc123def456789012345678901234567890abcd"
+
+# Optional: Override default author
+# author_name: "Developer Name"
+# author_email: "dev@example.com"
+
+# Place test files in the files/ subfolder

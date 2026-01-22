@@ -1,0 +1,17 @@
+[project]
+name = "backdate-prs"
+version = "0.1.0"
+description = "Tool to create backdated PRs with F2P/P2P test validation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+backdate-prs = "backdate_prs.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

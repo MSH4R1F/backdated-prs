@@ -1,0 +1,17 @@
+# Project Configuration
+# Copy this folder and rename it to your project name
+
+# Required: Source repository to clone
+source_repo: "https://github.com/OWNER/ORIGINAL-REPO"
+
+# Required: New repository to create and push to
+new_repo: "https://github.com/OWNER/NEW-REPO"
+
+# Optional: Base branch (default: main)
+base_branch: "main"
+
+# Optional: Default author for new commits (test files)
+# If not set, uses git config values
+default_author:
+  name: "Your Name"
+  email: "your.email@example.com"

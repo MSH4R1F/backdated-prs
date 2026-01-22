@@ -1,0 +1,26 @@
+# Environment
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Node (legacy)
+node_modules/
+
+projects/hr-backend-20
+
+.claude

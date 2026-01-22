@@ -1,0 +1,36 @@
+# PR Definition
+# This file defines a backdated PR
+
+# Required: PR title
+title: "feat: Add new feature"
+
+# Required: PR description
+description: |
+  This PR implements a new feature.
+
+  Changes:
+  - Added new functionality
+  - Updated existing code
+  - Added tests
+
+  Closes #123
+
+# Required: Branch name for the PR
+branch_name: "feature/new-feature"
+
+# Required: Commit SHA to insert this PR after
+# Find with: git log --oneline
+insert_after_sha: "abc123def456789012345678901234567890abcd"
+
+# Required: Existing commits to cherry-pick into this PR (in order)
+# Find with: git log --oneline --all
+include_commits:
+  - "def456789012345678901234567890abcdef12"
+  - "789012345678901234567890abcdef123456"
+
+# Required: When to date the merge (ISO 8601)
+merge_date: "2024-06-15T14:30:00Z"
+
+# Optional: Labels to add to the PR
+labels:
+  - "enhancement"

@@ -1,0 +1,13 @@
+# Commit Definition
+# This file defines a new commit to add (typically test files)
+
+# Required: Commit message
+message: "test: add unit tests for new feature"
+
+# Optional: Override default author
+# author_name: "Developer Name"
+# author_email: "dev@example.com"
+
+# Place test files in the files/ subfolder
+# The directory structure mirrors the target repository
+# Example: files/tests/feature.test.ts -> tests/feature.test.ts
