@@ -677,6 +677,8 @@ def print_results(results: TestResults) -> None:
             verdict = r.verdict[:25] if r.verdict else "ERROR"
 
         print(f"{r.pr_id:<12} {r.f2p_count:>5} {r.p2p_count:>5} {verdict:<25} {title}")
+        if r.error and not r.success:
+            print(f"             Error: {r.error}")
 
     print()
 
