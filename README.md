@@ -11,16 +11,28 @@ A tool to create backdated pull requests with F2P/P2P test validation. Designed 
 
 ## Installation
 
+### Option 1: Using uv (recommended)
+
+[uv](https://docs.astral.sh/uv/) is a fast Python package manager. It creates a lightweight virtual environment without pip.
+
 ```bash
-# Clone the repository
 git clone <repo-url>
 cd backdate-prs-tool
-
-# Install with uv
 uv sync
+uv run backdate-prs  # Run the tool
+```
 
-# Or install with pip
+### Option 2: Using pip
+
+Use standard Python tooling if you prefer not to install uv.
+
+```bash
+git clone <repo-url>
+cd backdate-prs-tool
+python -m venv .venv
+source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -e .
+python -m backdate_prs.cli  # Run the tool
 ```
 
 ## Authentication
