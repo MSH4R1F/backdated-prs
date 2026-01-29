@@ -1,0 +1,7 @@
+# Required
+message: "test: add base test suite for food tracking"
+insert_after_sha: "dbba8d3250a9750720db29843d9314bd9362010f"
+
+# Optional
+author_name: "Mohamed Sharif"
+author_email: "msharabdq@gmail.com"

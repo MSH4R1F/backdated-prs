@@ -1,0 +1,9 @@
+# Project Configuration
+# Copy this folder and rename it to your project name
+source_repo: "https://github.com/repo-sourcing/fond-app"  # Your GitHub invitation repo
+new_repo: "https://github.com/MSH4R1F/new-fond-app"
+# Required: Commit message
+base_branch: "bugfix/homescreen-issue-fix"
+default_author:
+  name: "Mohamed Sharif"
+  email: "msharabdq@gmail.com"

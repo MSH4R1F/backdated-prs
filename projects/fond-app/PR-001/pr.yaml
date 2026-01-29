@@ -1,0 +1,50 @@
+# PR Definition
+# This file defines a backdated PR for boarding mode sync time feature
+
+# Required: PR title
+title: "feat: Add sync time validation for boarding mode"
+
+# Required: PR description
+description: |
+  This PR implements time synchronization for boarding mode to ensure accurate mode transitions.
+
+  ## Changes
+  - Added sync time validation in boarding mode
+  - Implemented start time and end time checks
+  - Added time validation error handling
+  - Updated mode transition logic to respect time constraints
+
+  ## Test Coverage
+  This feature addresses the following test cases from the Boarding Mode test suite:
+  - TC-6: Change mode to boarding mode with time validation
+  - TC-7: End time greater than start time validation
+  - TC-8: Start time greater than end time error handling
+  - TC-11: Start time greater than current time handling
+  - TC-12: Start time equals current time behavior
+
+  ## Related Test Cases
+  See: Fond Test Case Sheet - Boarding Mode.csv
+
+# Required: Branch name for the PR
+branch_name: "feature/boarding-mode-sync-time"
+
+# Required: Commit SHA to insert this PR after
+# Find the SHA of a commit from May 29, 2024 or earlier
+# Run: gh api "repos/TST-Technology/fond-app/commits?sha=bugfix/homescreen-issue-fix&until=2024-05-29T23:59:59Z&per_page=5" --jq '.[] | "\(.sha[0:7]) \(.commit.message | split("\n")[0])"'
+insert_after_sha: "REPLACE_WITH_SHA_FROM_MAY_29_OR_EARLIER"
+
+# Required: Existing commits to cherry-pick into this PR (in order)
+# Find the commit SHA for "Added: sync time in boarding mode" from May 30, 2024
+# Run: gh api "repos/TST-Technology/fond-app/commits?sha=bugfix/homescreen-issue-fix&since=2024-05-30T00:00:00Z&until=2024-05-30T23:59:59Z&per_page=100" --jq '.[] | select(.commit.message | contains("sync time")) | "\(.sha) \(.commit.message | split("\n")[0])"'
+include_commits:
+  - "REPLACE_WITH_SYNC_TIME_COMMIT_SHA"
+
+# Required: When to date the merge (ISO 8601)
+# Set to May 30, 2024, late afternoon
+merge_date: "2024-05-30T16:30:00Z"
+
+# Optional: Labels to add to the PR
+labels:
+  - "enhancement"
+  - "boarding-mode"
+  - "feature"

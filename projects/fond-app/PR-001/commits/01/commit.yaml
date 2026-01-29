@@ -1,0 +1,13 @@
+# Commit Definition
+# Test files for boarding mode sync time validation
+
+# Required: Commit message
+message: "test: add boarding mode time sync validation tests"
+
+# Optional: Override default author
+author_name: "Mohamed Sharif"
+author_email: "msharabdq@gmail.com"
+
+# Place test files in the files/ subfolder
+# The directory structure mirrors the target repository
+# Tests cover TC-6, TC-7, TC-8, TC-11, TC-12 from Boarding Mode test cases
